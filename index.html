@@ -431,9 +431,7 @@
       <h2 id="t-hl">Highlights</h2>
       <p>2-Year Welfare Plan: Tap any point &amp; read <b>What, How &amp; When</b>.</p>
     </div>
-    <!-- Section buttons (1. Apolitical Status … 9. Second Year) — hidden for now
     <nav class="sec-nav" id="sec-nav" aria-label="Plan sections"></nav>
-    -->
     <div id="hl-list" class="hl-list"></div>
   </section>
 
@@ -748,12 +746,10 @@ PLAN.forEach(g => {
   const card = document.createElement('div');
   card.className = 'card hl-card';
   card.id = 'hl-sec-' + g.n;
-  /* Section buttons — hidden for now (see the commented-out #sec-nav above)
   const link = document.createElement('a');
   link.href = '#highlights:hl-sec-' + g.n;
   link.innerHTML = `<span class="n">${g.n}.</span>${g.short}`;
   document.getElementById('sec-nav').appendChild(link);
-  */
   card.innerHTML = `<div class="hl-head"><div class="num">${g.n}</div><h2>${g.title}</h2></div>${rows}`;
   hlList.appendChild(card);
 });
